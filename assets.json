@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "assets": {
+    "color": {
+      "children": {
+        "progress-track": {"value": {"light": "#e4e4e4", "dark": "#3a3a3a"}},
+        "progress-fill": {"value": {"light": "#00508f", "dark": "#8cc8ff"}},
+        "progress-success": {"value": {"light": "#267326", "dark": "#78c878"}},
+        "progress-error": {"value": {"light": "#a3001b", "dark": "#ff8a8a"}},
+        "tree-guide": {"value": {"light": "#d0d0d0", "dark": "#4a4a4a"}},
+        "tab-active": {"value": {"light": "#000000", "dark": "#dddddd"}},
+        "live": {"value": {"light": "#267326", "dark": "#78c878"}},
+        "live-reconnecting": {"value": {"light": "#7a4a00", "dark": "#ffb766"}},
+        "live-standalone": {"value": {"light": "#555555", "dark": "#bdbdbd"}}
+      }
+    }
+  }
+}
